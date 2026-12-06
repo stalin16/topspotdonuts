@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Spot Donuts Admin</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    <h1>🍩 Top Spot Donuts Admin</h1>
+
+    <!-- LOGIN -->
+
+    <div id="loginSection">
+
+        <h2>Admin Login</h2>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password">
+
+        <button onclick="login()">
+            Login
+        </button>
+
+    </div>
+
+    <!-- MANAGEMENT -->
+
+    <div id="adminSection" class="hidden">
+
+        <div class="top-bar">
+
+            <h2>Product Management</h2>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+        <form id="productForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Product Name"
+                required>
+
+            <textarea
+                id="description"
+                placeholder="Description"
+                required></textarea>
+
+            <input
+                type="text"
+                id="price"
+                placeholder="$4.50"
+                required>
+
+            <input
+                type="file"
+                id="imageFile"
+                accept="image/*"
+                required
+                title="Upload an image file"
+                placeholder="Choose an image">
+
+            <label class="feature-box">
+
+                <input
+                    type="checkbox"
+                    id="featured">
+
+                Featured Best Seller
+
+            </label>
+
+            <button type="submit">
+                Save Product
+            </button>
+
+        </form>
+
+        <div id="productList"></div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+<script src="supabase.js"></script>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

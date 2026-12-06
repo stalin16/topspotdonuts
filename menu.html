@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Our Menu | Top Spot Donuts</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mobile.css" />
+    <link rel="stylesheet" href="tablet.css" />
+    <link rel="stylesheet" href="smallMobile.css" />
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="stylesheet" href="menuMobile.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/Designer.png" alt="Top Spot Donuts" />
+        </a>
+      </div>
+
+      <nav class="desktop-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="index.html#about">Our Story</a></li>
+          <li><a href="index.html#visit">Visit Us</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle">☰</button>
+    </header>
+
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="index.html#about">Our Story</a>
+      <a href="index.html#visit">Visit Us</a>
+    </div>
+
+    <section class="menu-hero">
+      <span class="tagline"> MADE FRESH DAILY </span>
+
+      <h1>Our Full Menu</h1>
+
+      <p>
+        Fresh donuts made daily with quality ingredients and over a decade of
+        tradition.
+      </p>
+    </section>
+
+    <section class="menu-page">
+      <div class="menu-grid" id="menuGrid">
+        
+      </div>
+    </section>
+
+    <footer>
+      <h1>TOP SPOT DONUTS</h1>
+
+      <p>Fresh every morning. Made with love.</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+    <script src="supabase.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

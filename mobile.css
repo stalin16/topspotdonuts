@@ -1,0 +1,109 @@
+@media (max-width: 768px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+
+    font-size: 2rem;
+
+    border: none;
+    background: none;
+
+    cursor: pointer;
+
+    color: var(--red);
+  }
+  .header {
+    background: rgb(255, 246, 246);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+  }
+
+  .logo img {
+    width: 125px;
+  }
+
+  .hero,
+  .location {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .about {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 70px 6%;
+  }
+  .hero {
+    padding: 30px 6%;
+    gap: 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 4rem;
+  }
+
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  .products h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  .location {
+    gap: 40px;
+  }
+  .location-image img {
+    max-width: 400px;
+    margin: auto;
+  }
+ 
+  /* MOBILE SIDEBAR */
+
+  .mobile-menu {
+    position: fixed;
+    display: block;
+    top: 75px;
+    right: -280px;
+
+    width: 250px;
+    height: auto;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+
+    transition: right 0.3s ease;
+
+    z-index: 2000;
+  }
+
+  .mobile-menu.active {
+    right: 20px;
+  }
+
+  .mobile-menu a {
+    display: block;
+
+    padding: 14px 0;
+
+    color: var(--brown);
+
+    font-weight: 600;
+
+    border-bottom: 1px solid #eee;
+  }
+
+  .mobile-menu a:last-child {
+    border-bottom: none;
+  }
+}

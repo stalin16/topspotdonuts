@@ -1,0 +1,21 @@
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  .products h2,
+  .about-content h2 {
+    font-size: 2rem;
+  }
+
+  .btn-primary,
+  .btn-outline,
+  .btn-location {
+    width: 100%;
+  }
+  #menu,
+  #about,
+  #visit {
+    scroll-margin-top: 0px;
+  }
+}

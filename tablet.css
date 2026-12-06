@@ -1,0 +1,38 @@
+@media (max-width: 1200px) {
+  .hero {
+    gap: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 5rem;
+  }
+
+  .product-grid {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+
+    gap: 20px;
+  }
+
+  .logo img {
+    width: 150px;
+  }
+  .location {
+    gap: 40px;
+  }
+  .about {
+    gap: 50px;
+  }
+  .about-content h2 {
+    font-size: 3rem;
+  }
+  .nav-links {
+    gap: 30px;
+  }
+  #menu,
+#about,
+#visit{
+    scroll-margin-top:0px;
+}
+}

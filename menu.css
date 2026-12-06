@@ -1,0 +1,87 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: rgb(255, 246, 246);
+  color: var(--brown);
+}
+.menu-hero {
+  text-align: center;
+
+  padding: 0px 5% 50px;
+}
+
+.menu-hero h1 {
+  font-family: "Playfair Display", serif;
+
+  font-size: 5rem;
+
+  margin: 20px 0;
+}
+
+.menu-hero p {
+  max-width: 600px;
+
+  margin: auto;
+}
+
+.menu-page {
+  top: 5px;
+  width: 82%;
+
+  max-width: 1570px;
+
+  margin: auto;
+
+  padding-bottom: 100px;
+}
+
+.menu-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 30px;
+}
+
+.menu-card {
+  background: transparent;
+
+  overflow: hidden;
+
+  transition: transform 0.3s ease;
+
+  cursor: pointer;
+  border-radius: 14px;
+}
+
+.menu-card img {
+  width: 100%;
+
+  aspect-ratio: 1/1;
+
+  object-fit: cover;
+
+  border-radius: 14px;
+
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+.menu-card:hover img {
+  transform: scale(1.07);
+}
+
+.menu-card h3 {
+  font-family: "Playfair Display", serif;
+
+  font-size: 1.4rem;
+}
+
+.menu-card p {
+  margin: 8px 0;
+
+  color: #666;
+}
+
+.menu-card span {
+  color: var(--red);
+
+  font-weight: 500;
+}
